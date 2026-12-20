@@ -84,7 +84,7 @@ const skills = [
 
 export function Skills() {
   return (
-    <SectionBackground>
+    <SectionBackground tone="sky">
       <section id="skills">
         <div className="container mx-auto px-6">
           <SectionTitle subtitle="Combining cutting-edge AI technologies with modern development tools to build intelligent, impactful solutions 🧠🚀">

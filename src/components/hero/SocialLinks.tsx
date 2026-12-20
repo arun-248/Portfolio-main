@@ -5,7 +5,7 @@ import { FaXTwitter } from 'react-icons/fa6';
 const links = [
   {
     href: 'https://github.com/arun-248',
-    icon: <Github className="w-6 h-6 text-gray-900 dark:text-white" />,
+    icon: <Github className="w-6 h-6 text-ink dark:text-white" />,
     label: 'GitHub',
   },
   {
@@ -25,7 +25,7 @@ const links = [
   },
   {
     href: 'https://x.com/Arun2484?s=08',
-    icon: <FaXTwitter className="w-6 h-6 text-gray-900 dark:text-white" />,
+    icon: <FaXTwitter className="w-6 h-6 text-ink dark:text-white" />,
     label: 'Twitter',
   },
 ];
@@ -40,9 +40,9 @@ export function SocialLinks() {
           target="_blank"
           rel="noopener noreferrer"
           aria-label={label}
-          className="group relative p-3 bg-white dark:bg-gray-900 rounded-lg hover:scale-110 transform transition-transform duration-300 border border-gray-200 dark:border-gray-800"
+          className="group relative p-3 bg-white/80 dark:bg-gray-900 rounded-lg hover:scale-110 transform transition-transform duration-300 border border-white shadow-glass dark:shadow-none dark:border-gray-800"
         >
-          <div className="absolute inset-0 bg-gradient-to-r from-blue-600/20 to-purple-600/20 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity duration-200" />
+          <div className="absolute inset-0 bg-gradient-to-r from-violet-400/20 to-sky-300/20 dark:from-blue-600/20 dark:to-purple-600/20 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity duration-200" />
           <div>{icon}</div>
         </a>
       ))}

@@ -19,10 +19,10 @@ export function Hero() {
       className="min-h-screen flex items-center justify-center relative [overflow:clip]"
     >
       {/* Animated background with particles */}
-      <div className="absolute inset-0 bg-gradient-to-br from-gray-50 via-slate-100/60 to-blue-50/60 dark:from-black dark:via-gray-950/60 dark:to-slate-950/60">
-        <div className="absolute inset-0 bg-grid-pattern opacity-[0.08]" />
-        <div className="absolute top-1/4 left-1/4 w-64 h-64 bg-blue-400/30 dark:bg-blue-600/30 rounded-full blur-3xl animate-pulse" />
-        <div className="absolute bottom-1/4 right-1/4 w-64 h-64 bg-purple-400/30 dark:bg-purple-600/30 rounded-full blur-3xl animate-pulse delay-1000" />
+      <div className="absolute inset-0 bg-mesh-hero dark:bg-gradient-to-br dark:from-black dark:via-gray-950/60 dark:to-slate-950/60">
+        <div className="absolute inset-0 bg-grid-pattern opacity-[0.05] dark:opacity-[0.08]" />
+        <div className="absolute top-1/4 left-1/4 w-64 h-64 bg-violet-300/40 dark:bg-blue-600/30 rounded-full blur-3xl animate-pulse" />
+        <div className="absolute bottom-1/4 right-1/4 w-64 h-64 bg-pink-300/40 dark:bg-purple-600/30 rounded-full blur-3xl animate-pulse delay-1000" />
       </div>
 
       <div className="container mx-auto px-10 py-16 relative z-10">
@@ -31,13 +31,13 @@ export function Hero() {
           {/* Left Column - Content */}
           <div className="flex flex-col items-center justify-center text-center space-y-4 order-2 md:order-1">
             <div className="space-y-2">
-              <div className="inline-block bg-blue-100 dark:bg-blue-900/50 backdrop-blur-sm text-blue-600 dark:text-blue-300 text-sm font-medium px-4 py-2 rounded-full">
+              <div className="inline-block bg-white/80 shadow-glass dark:shadow-none dark:bg-blue-900/50 backdrop-blur-sm text-violet-700 dark:text-blue-300 text-sm font-medium px-4 py-2 rounded-full">
                 Hey! <span className="inline-block origin-[70%_70%] animate-wave">👋</span> I'm
               </div>
               <h1 className="text-4xl sm:text-5xl md:text-6xl font-bold bg-gradient-to-r from-blue-600 via-purple-600 to-blue-600 bg-clip-text text-transparent animate-gradient">
                 Arun Chinthalapally
               </h1>
-              <div className="text-xl sm:text-2xl md:text-2xl text-gray-600 dark:text-gray-300">
+              <div className="text-xl sm:text-2xl md:text-2xl text-ink-soft dark:text-gray-300">
                 I'm a <TypeWriter words={roles} delay={100} />
               </div>
             </div>
@@ -72,7 +72,7 @@ export function Hero() {
             href="#about"
             className="p-2"
           >
-            <ArrowDown className="w-6 h-6 text-gray-600 dark:text-gray-300" />
+            <ArrowDown className="w-6 h-6 text-ink-soft dark:text-gray-300" />
           </Link>
         </div>
       </div>

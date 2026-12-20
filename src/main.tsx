@@ -3,14 +3,8 @@ import { createRoot } from 'react-dom/client';
 import App from './App.tsx';
 import './index.css';
 
-// Apply initial theme before render to prevent flash
-const savedTheme = localStorage.getItem('theme');
-const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
-const isDark = savedTheme ? savedTheme === 'dark' : prefersDark;
-
-if (isDark) {
-  document.documentElement.classList.add('dark');
-}
+// The theme (dark by default, or the visitor's saved choice) is applied by the
+// inline script in index.html before first paint, so there is no flash here.
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>

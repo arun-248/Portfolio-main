@@ -28,7 +28,7 @@ export function ScrollToTop() {
       <div className="fixed bottom-6 right-6 z-50">
         <button
           onClick={scrollToTop}
-          className="relative p-3 bg-blue-600 text-white rounded-full shadow-md hover:bg-blue-700 transition group"
+          className="relative p-3 bg-gradient-to-br from-violet-600 to-fuchsia-500 dark:bg-none dark:bg-blue-600 text-white rounded-full shadow-md shadow-blue-300/50 dark:shadow-black/10 hover:brightness-110 dark:hover:brightness-100 dark:hover:bg-blue-700 transition group"
           aria-label="Scroll to top"
         >
           {/* Circular Progress Ring */}
@@ -63,7 +63,7 @@ export function ScrollToTop() {
           <ArrowUp className="w-5 h-5 relative z-10" />
 
           {/* Tooltip */}
-          <span className="absolute right-full mr-2 px-2 py-1 text-sm text-white bg-gray-900 rounded opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap">
+          <span className="absolute right-full mr-2 px-2 py-1 text-sm text-white bg-ink dark:bg-gray-900 rounded opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap">
             Scroll to top
           </span>
         </button>

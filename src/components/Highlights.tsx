@@ -55,7 +55,7 @@ export function Highlights() {
   }, []);
 
   return (
-    <SectionBackground>
+    <SectionBackground tone="mint">
       <section id="highlights">
         <div className="container mx-auto max-w-6xl px-8 space-y-20">
           <SectionTitle subtitle="Explore my coding journey: LeetCode 🧩, HackerRank 🏆, and GitHub 💻 contributions">
@@ -74,16 +74,16 @@ export function Highlights() {
                 <img
                   src="https://leetcard.jacoblin.cool/arun248?theme=dark&font=Inter&ext=activity&border=2&radius=10"
                   title="LeetCode Activity"
-                  className="absolute w-full h-full rounded-xl shadow-md"
+                  className="absolute w-full h-full rounded-xl shadow-glass dark:shadow-md"
                 />
               </div>
 
               {/* LeetCode Journey Text */}
               <div>
-                <h4 className="text-center text-xl font-bold text-blue-600 dark:text-blue-400 mb-4">
+                <h4 className="text-center text-xl font-bold text-violet-700 dark:text-blue-400 mb-4">
                   My LeetCode Journey
                 </h4>
-                <p className="text-lg text-gray-600 dark:text-gray-300 mb-4 leading-relaxed">
+                <p className="text-lg text-ink-soft dark:text-gray-300 mb-4 leading-relaxed">
   Consistency is the foundation of my growth as an engineer.
   <br />
   <br />
@@ -102,7 +102,7 @@ export function Highlights() {
                     href="https://leetcode.com/u/arun248/"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="flex items-center gap-2 bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 hover:scale-105 transition-all"
+                    className="flex items-center gap-2 bg-gradient-to-r from-violet-600 to-fuchsia-500 dark:bg-none dark:bg-blue-600 text-white px-4 py-2 rounded-xl dark:rounded-lg shadow-md shadow-violet-400/40 dark:shadow-none hover:brightness-110 dark:hover:brightness-100 dark:hover:bg-blue-700 hover:scale-105 transition-all"
                   >
                     <SiLeetcode className="w-5 h-5" /> View Profile
                   </a>
@@ -118,17 +118,17 @@ export function Highlights() {
               Achievements
             </h3>
 
-            <div className="bg-gray-50 dark:bg-gray-800 p-8 rounded-lg shadow-md grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+            <div className="glass-card border border-white dark:border-0 bg-gray-50 dark:bg-gray-800 p-8 rounded-lg shadow-glass dark:shadow-md grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
               {/* Left side → Stars (Python & SQL) */}
               <div className="space-y-8">
-                <h4 className="font-semibold text-lg text-gray-800 dark:text-gray-200 mb-6">
+                <h4 className="font-semibold text-lg text-ink dark:text-gray-200 mb-6">
                   Badges & Stars
                 </h4>
 
                 <div className="flex items-center gap-4">
                   <FaHackerrank size={40} className="text-green-500" />
                   <div>
-                    <p className="text-xl font-bold text-gray-700 dark:text-gray-300">
+                    <p className="text-xl font-bold text-ink-soft dark:text-gray-300">
                       Python – 5★
                     </p>
                     <p className="text-yellow-500 text-lg">★★★★★</p>
@@ -138,7 +138,7 @@ export function Highlights() {
                 <div className="flex items-center gap-4">
                   <FaHackerrank size={40} className="text-green-500" />
                   <div>
-                    <p className="text-xl font-bold text-gray-700 dark:text-gray-300">
+                    <p className="text-xl font-bold text-ink-soft dark:text-gray-300">
                       SQL – 5★
                     </p>
                     <p className="text-yellow-500 text-lg">★★★★★</p>
@@ -148,10 +148,10 @@ export function Highlights() {
 
               {/* Right side → Certifications */}
               <div>
-                <h4 className="font-semibold text-lg text-gray-800 dark:text-gray-200 mb-6">
+                <h4 className="font-semibold text-lg text-ink dark:text-gray-200 mb-6">
                   Verified Certifications
                 </h4>
-                <ul className="list-disc pl-6 space-y-2 text-gray-700 dark:text-gray-300">
+                <ul className="list-disc pl-6 space-y-2 text-ink-soft dark:text-gray-300">
                   <li>Python (Basic)</li>
                   <li>Problem Solving (Basic)</li>
                   <li>Problem Solving (Intermediate)</li>
@@ -183,7 +183,7 @@ export function Highlights() {
             </h3>
 
             <div className="mb-10 flex flex-col items-center">
-              <div className="w-full p-6 border border-gray-300 dark:border-gray-600 rounded-lg shadow-lg">
+              <div className="w-full p-6 glass-card border border-gray-300 dark:border-gray-600 rounded-lg shadow-glass dark:shadow-lg">
                 <GitHubCalendar
                   username="arun-248"
                   blockSize={14.6}
@@ -210,15 +210,15 @@ export function Highlights() {
                   href={repo.html_url}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="block p-6 bg-white dark:bg-gray-900 border border-gray-300 dark:border-gray-600 rounded-lg shadow hover:shadow-lg transition-transform duration-300 transform hover:scale-105"
+                  className="block p-6 glass-card bg-white dark:bg-gray-900 border border-gray-300 dark:border-gray-600 rounded-lg shadow-glass hover:shadow-glass-hover dark:shadow dark:hover:shadow-lg transition-transform duration-300 transform hover:scale-105"
                 >
-                  <h4 className="text-xl font-semibold text-blue-600 dark:text-blue-400">
+                  <h4 className="text-xl font-semibold text-violet-700 dark:text-blue-400">
                     {repo.name}
                   </h4>
-                  <p className="text-gray-600 dark:text-gray-300 line-clamp-3">
+                  <p className="text-ink-soft dark:text-gray-300 line-clamp-3">
                     {repo.description}
                   </p>
-                  <div className="mt-4 flex items-center justify-between text-gray-500">
+                  <div className="mt-4 flex items-center justify-between text-ink-muted dark:text-gray-500">
                     <span>{repo.language}</span>
                     <div className="flex space-x-4">
                       <span>⭐ {repo.stars}</span>
@@ -231,7 +231,7 @@ export function Highlights() {
 
             {/* GitHub Profile */}
             {user && (
-              <div className="flex flex-col md:flex-row items-center justify-between bg-white dark:bg-gray-900 border border-gray-300 dark:border-gray-600 rounded-lg p-6 shadow-lg">
+              <div className="flex flex-col md:flex-row items-center justify-between glass-card bg-white dark:bg-gray-900 border border-gray-300 dark:border-gray-600 rounded-lg p-6 shadow-glass dark:shadow-lg">
                 <div className="flex items-center space-x-4">
                   <img
                     src={user.avatar_url}
@@ -239,21 +239,21 @@ export function Highlights() {
                     className="w-16 h-16 md:w-20 md:h-20 rounded-full border-2 border-blue-600"
                   />
                   <div>
-                    <h4 className="text-xl font-semibold text-gray-900 dark:text-white">
+                    <h4 className="text-xl font-semibold text-ink dark:text-white">
                       {user.name}
                     </h4>
-                    <p className="text-gray-600 dark:text-gray-400">
+                    <p className="text-ink-soft dark:text-gray-400">
                       @{user.login}
                     </p>
                   </div>
                 </div>
 
-                <p className="hidden md:block text-gray-700 dark:text-gray-300 flex-1 text-center md:text-left mx-6 max-w-xl break-words">
+                <p className="hidden md:block text-ink-soft dark:text-gray-300 flex-1 text-center md:text-left mx-6 max-w-xl break-words">
                   {user.bio ||
                     "Aspiring Data Scientist | AI & Machine Learning Enthusiast | Turning data into insights"}
                 </p>
 
-                <div className="flex flex-wrap items-center justify-center md:justify-start space-x-4 md:space-x-6 text-gray-600 dark:text-gray-400 mt-4 md:mt-0">
+                <div className="flex flex-wrap items-center justify-center md:justify-start space-x-4 md:space-x-6 text-ink-soft dark:text-gray-400 mt-4 md:mt-0">
                   <span className="flex items-center gap-1 text-sm">
                     👥 {user.followers} Followers
                   </span>
@@ -264,7 +264,7 @@ export function Highlights() {
                     href={user.html_url}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="w-full md:w-auto text-center flex items-center justify-center gap-2 bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 hover:scale-105 transition-all mt-3 md:mt-0"
+                    className="w-full md:w-auto text-center flex items-center justify-center gap-2 bg-gradient-to-r from-violet-600 to-fuchsia-500 dark:bg-none dark:bg-blue-600 text-white px-4 py-2 rounded-xl dark:rounded-lg shadow-md shadow-violet-400/40 dark:shadow-none hover:brightness-110 dark:hover:brightness-100 dark:hover:bg-blue-700 hover:scale-105 transition-all mt-3 md:mt-0"
                   >
                     <Github className="w-5 h-5" /> View Profile
                   </a>

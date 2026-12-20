@@ -12,7 +12,7 @@ function FooterLink({ href, children }: FooterLinkProps) {
   return (
     <a
       href={href}
-      className="text-gray-500 hover:text-cyan-500 dark:text-gray-400 dark:hover:text-cyan-400 transition-colors"
+      className="text-ink-soft hover:text-violet-700 dark:text-gray-400 dark:hover:text-cyan-400 transition-colors"
     >
       {children}
     </a>
@@ -34,7 +34,7 @@ export function Footer() {
   ];
 
   return (
-    <footer className="relative bg-gradient-to-br from-gray-50 via-slate-100/80 to-blue-50/60 dark:from-black dark:via-gray-950/80 dark:to-slate-950/60 border-t border-gray-200 dark:border-gray-800">
+    <footer className="relative bg-mesh-footer dark:bg-gradient-to-br dark:from-black dark:via-gray-950/80 dark:to-slate-950/60 border-t border-white dark:border-gray-800">
       <div className="container mx-auto px-6 py-8 relative">
         <div className="flex flex-col items-center gap-6">
           {/* Navigation Links */}
@@ -52,11 +52,11 @@ export function Footer() {
           </div>
 
           {/* Copyright */}
-          <div className="text-sm text-gray-500 dark:text-gray-400 text-center">
+          <div className="text-sm text-ink-soft dark:text-gray-400 text-center">
             <p>© {currentYear} Arun Chinthalapally. All rights reserved.</p>
             <p className="flex items-center justify-center gap-2">
               Built with{" "}
-              <FaReact className="w-6 h-6 text-blue-500 animate-spin" /> and{" "}
+              <FaReact className="w-6 h-6 text-violet-500 animate-spin" /> and{" "}
               <SiVite className="w-6 h-6 text-yellow-500 animate-pulse" />
             </p>
           </div>

@@ -20,7 +20,7 @@ interface ProjectCardProps {
 export function ProjectCard({ title, description, image, link, github, techStack }: ProjectCardProps) {
   return (
     <div className="group relative">
-      <div className="relative bg-white dark:bg-gray-900 border border-gray-300 dark:border-gray-700 hover:border-blue-500 dark:hover:border-blue-400 rounded-2xl shadow-lg overflow-hidden transition duration-300 hover:shadow-blue-500/10">
+      <div className="relative glass-card bg-white dark:bg-gray-900 border border-gray-300 dark:border-gray-700 hover:border-blue-500 dark:hover:border-blue-400 rounded-2xl shadow-glass hover:shadow-glass-hover dark:shadow-lg dark:hover:shadow-lg overflow-hidden transition duration-300 dark:hover:shadow-blue-500/10">
 
         {/* Image */}
         <div className="relative overflow-hidden p-4 pb-0">
@@ -37,14 +37,14 @@ export function ProjectCard({ title, description, image, link, github, techStack
         <div className="p-6">
           {/* Title + Icons */}
           <div className="flex items-center justify-between mb-2">
-            <h3 className="text-xl font-semibold text-gray-800 dark:text-white">{title}</h3>
+            <h3 className="text-xl font-semibold text-ink dark:text-white">{title}</h3>
             <div className="flex gap-3">
               {github && (
                 <a
                   href={github}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="p-2 rounded-full text-gray-600 dark:text-gray-300 hover:bg-blue-600 hover:text-white transition-colors duration-300"
+                  className="p-2 rounded-full text-ink-soft dark:text-gray-300 hover:bg-violet-600 dark:hover:bg-blue-600 hover:text-white transition-colors duration-300"
                 >
                   <SiGithub className="w-6 h-6" />
                 </a>
@@ -54,7 +54,7 @@ export function ProjectCard({ title, description, image, link, github, techStack
                   href={link}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="p-2 rounded-full text-gray-600 dark:text-gray-300 hover:bg-blue-600 hover:text-white transition-colors duration-300"
+                  className="p-2 rounded-full text-ink-soft dark:text-gray-300 hover:bg-violet-600 dark:hover:bg-blue-600 hover:text-white transition-colors duration-300"
                 >
                   <FaGlobe className="w-6 h-6" />
                 </a>
@@ -63,7 +63,7 @@ export function ProjectCard({ title, description, image, link, github, techStack
           </div>
 
           {/* Description */}
-          <p className="text-sm sm:text-base text-gray-600 dark:text-gray-400 mb-4">
+          <p className="text-sm sm:text-base text-ink-soft dark:text-gray-400 mb-4">
             {description}
           </p>
 
@@ -73,11 +73,11 @@ export function ProjectCard({ title, description, image, link, github, techStack
               const Icon = item.icon;
               return (
                 <div key={index} className="relative">
-                  <div className="peer p-2 rounded-lg bg-gray-200 dark:bg-gray-800">
+                  <div className="peer p-2 rounded-lg bg-az-lavender/70 dark:bg-gray-800">
                     <Icon className="w-6 h-6" color={item.color} />
                   </div>
                   {/* Tooltip */}
-                  <div className="absolute -top-8 left-1/2 -translate-x-1/2 bg-gray-700 text-white text-xs rounded px-2 py-1 
+                  <div className="absolute -top-8 left-1/2 -translate-x-1/2 bg-ink dark:bg-gray-700 text-white text-xs rounded px-2 py-1 
                         opacity-0 peer-hover:opacity-100 transition-opacity pointer-events-none whitespace-nowrap z-10">
                     {item.name}
                   </div>

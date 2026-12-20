@@ -195,7 +195,7 @@ const projects = [
 
 export function Projects() {
   return (
-    <SectionBackground>
+    <SectionBackground tone="peach">
       <section id="projects">
         <div className="container mx-auto px-8">
           <SectionTitle subtitle="Crafting code into solutions I'm proud of, from concept to creation">

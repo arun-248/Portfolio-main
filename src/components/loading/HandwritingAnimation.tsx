@@ -73,7 +73,7 @@ export function HandwritingAnimation({
 
   return (
     <div
-      className={`w-full h-screen flex items-center justify-center bg-white dark:bg-gray-900 ${className}`}
+      className={`w-full h-screen flex items-center justify-center bg-az-base dark:bg-gray-900 ${className}`}
     >
       <svg
         viewBox="0 0 1600 600"

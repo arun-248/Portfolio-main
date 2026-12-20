@@ -5,6 +5,22 @@
     <meta charset="UTF-8" />
     <link rel="icon" type="image/png" href="/assets/favicon-32x32.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark light" />
+
+    <!-- Theme: dark by default; restore the visitor's saved choice before first paint (no flash) -->
+    <script>
+      (function () {
+        var theme = 'dark';
+        try {
+          var saved = localStorage.getItem('theme');
+          if (saved === 'light' || saved === 'dark') theme = saved;
+        } catch (e) {}
+        var root = document.documentElement;
+        if (theme === 'dark') root.classList.add('dark');
+        root.style.colorScheme = theme;
+        root.style.backgroundColor = theme === 'dark' ? '#030712' : '#FFF7EA';
+      })();
+    </script>
     <title>Arun Chinthalapally - Portfolio</title>
 
     <!-- Primary SEO -->

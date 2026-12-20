@@ -351,15 +351,16 @@ export function Certifications() {
   };
 
   return (
-    <SectionBackground>
+    <SectionBackground tone="blush">
       <section id="certifications" className="space-y-12">
         <div className="container mx-auto px-6 text-left">
           <SectionTitle subtitle="Verified certifications and professional achievements">
             Certifications
           </SectionTitle>
 
+
           {/* Claude */}
-          <h3 className="text-2xl font-bold text-cyan-500 mb-6">Anthropic</h3>
+          <h3 id="cert-claude" className="scroll-mt-24 text-2xl font-bold text-violet-700 dark:text-cyan-500 mb-6">Anthropic</h3>
           <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6 mb-12">
             {groups.claude.map((c) => (
               <CertificationCard key={c.title} {...c} />
@@ -367,7 +368,7 @@ export function Certifications() {
           </div>
 
           {/* NASSCOM */}
-          <h3 className="text-2xl font-bold text-cyan-500 mb-6">NASSCOM</h3>
+          <h3 id="cert-nasscom" className="scroll-mt-24 text-2xl font-bold text-violet-700 dark:text-cyan-500 mb-6">NASSCOM</h3>
           <Slider {...sliderSettings} className="mb-12">
             {groups.nasscom.map((c) => (
               <div key={c.title} className="px-4">
@@ -377,7 +378,7 @@ export function Certifications() {
           </Slider>
 
           {/* Oracle */}
-          <h3 className="text-2xl font-bold text-cyan-500 mb-6">Oracle</h3>
+          <h3 id="cert-oracle" className="scroll-mt-24 text-2xl font-bold text-violet-700 dark:text-cyan-500 mb-6">Oracle</h3>
           <Slider {...sliderSettings} className="mb-12">
             {groups.oracle.map((c) => (
               <div key={c.title} className="px-4">
@@ -387,7 +388,7 @@ export function Certifications() {
           </Slider>
 
           {/* NxtWave */}
-          <h3 className="text-2xl font-bold text-cyan-500 mb-6">NxtWave</h3>
+          <h3 id="cert-nxtwave" className="scroll-mt-24 text-2xl font-bold text-violet-700 dark:text-cyan-500 mb-6">NxtWave</h3>
           {/* First 6 certificates visible */}
           <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6 mb-12">
             {groups.nxtwave.slice(0, 6).map((c) => (
@@ -408,7 +409,7 @@ export function Certifications() {
             <div className="text-center mb-12">
               <button
                 onClick={() => setShowMoreNxtWave(true)}
-                className="px-6 py-2 bg-cyan-500 text-white rounded hover:bg-cyan-600 transition"
+                className="px-6 py-2 bg-gradient-to-r from-violet-600 to-fuchsia-500 dark:bg-none dark:bg-cyan-500 text-white rounded-xl dark:rounded hover:brightness-110 dark:hover:brightness-100 dark:hover:bg-cyan-600 shadow-lg shadow-violet-400/40 dark:shadow-none transition"
               >
                 Show More
               </button>
@@ -416,7 +417,7 @@ export function Certifications() {
           )}
 
           {/* Tata and BCGX */}
-          <h3 className="text-2xl font-bold text-cyan-500 mb-6">
+          <h3 id="cert-tataBcgx" className="scroll-mt-24 text-2xl font-bold text-violet-700 dark:text-cyan-500 mb-6">
             Tata and BCGX
           </h3>
           <Slider {...sliderSettings} className="mb-12">
@@ -428,7 +429,7 @@ export function Certifications() {
           </Slider>
 
           {/* Others */}
-          <h3 className="text-2xl font-bold text-cyan-500 mb-6">Others</h3>
+          <h3 id="cert-others" className="scroll-mt-24 text-2xl font-bold text-violet-700 dark:text-cyan-500 mb-6">Others</h3>
           <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6 mb-12">
             {groups.others.map((c) => (
               <CertificationCard key={c.title} {...c} />
@@ -436,7 +437,7 @@ export function Certifications() {
           </div>
 
           {/* Workshops */}
-          <h3 className="text-2xl font-bold text-cyan-500 mb-6">Workshops</h3>
+          <h3 id="cert-workshops" className="scroll-mt-24 text-2xl font-bold text-violet-700 dark:text-cyan-500 mb-6">Workshops</h3>
           <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
             {groups.workshops.map((c) => (
               <CertificationCard key={c.title} {...c} />

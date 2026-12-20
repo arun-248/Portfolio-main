@@ -50,7 +50,7 @@ export function TypeWriter({
       className={`relative font-semibold ${
         gradient
           ? "bg-gradient-to-r from-blue-600 via-purple-600 to-pink-600 bg-clip-text text-transparent"
-          : "text-blue-600 dark:text-blue-400"
+          : "bg-gradient-to-r from-blue-600 via-indigo-600 to-violet-600 bg-clip-text text-transparent dark:bg-none dark:text-blue-400"
       }`}
     >
       <span className="whitespace-nowrap">{currentText}</span>

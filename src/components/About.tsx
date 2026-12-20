@@ -48,18 +48,18 @@ description: [
 
 export function About() {
   return (
-    <SectionBackground>
+    <SectionBackground tone="lavender">
       <section id="about">
         <div className="container mx-auto px-6">
           <SectionTitle subtitle="Building intelligent systems with AI, ML, and data-driven innovation.">About Me</SectionTitle>
 
           {/* Introduction */}
           <div className="max-w-5xl mx-auto mb-10 text-center">
-            <p className="text-base sm:text-lg text-gray-700 dark:text-gray-300 leading-relaxed">
-  Hey there! 👋 I'm <span className="text-blue-600 font-semibold">Arun Chinthalapally</span>, an M.Tech Artificial Intelligence student at <span className="text-blue-600 font-semibold">Amrita Vishwa Vidyapeetham, Coimbatore</span>. I'm passionate about designing and building intelligent AI systems using Generative AI, Large Language Models (LLMs), Agentic AI, Retrieval-Augmented Generation (RAG), Computer Vision, and Machine Learning to solve real-world challenges. My work focuses on developing innovative AI-powered applications, exploring emerging AI technologies, and creating scalable, intelligent solutions that bridge research with real-world impact.
+            <p className="text-base sm:text-lg text-ink-soft dark:text-gray-300 leading-relaxed">
+  Hey there! 👋 I'm <span className="text-violet-700 dark:text-blue-600 font-semibold">Arun Chinthalapally</span>, an M.Tech Artificial Intelligence student at <span className="text-violet-700 dark:text-blue-600 font-semibold">Amrita Vishwa Vidyapeetham, Coimbatore</span>. I'm passionate about designing and building intelligent AI systems using Generative AI, Large Language Models (LLMs), Agentic AI, Retrieval-Augmented Generation (RAG), Computer Vision, and Machine Learning to solve real-world challenges. My work focuses on developing innovative AI-powered applications, exploring emerging AI technologies, and creating scalable, intelligent solutions that bridge research with real-world impact.
 </p>
             <div className="mt-6 flex justify-center">
-              <span className="text-sm sm:text-base inline-block bg-blue-100 dark:bg-blue-900 text-blue-600 dark:text-blue-300 px-4 py-2 rounded-lg shadow">
+              <span className="text-sm sm:text-base inline-block bg-white/70 border border-white dark:border-0 dark:bg-blue-900 text-violet-700 dark:text-blue-300 px-4 py-2 rounded-lg shadow-glass dark:shadow">
                 🚀 Building intelligent AI systems for real-world impact
               </span>
             </div>
@@ -70,18 +70,18 @@ export function About() {
             {aboutSections.map(({ icon: Icon, title, description, color }) => (
               <div key={title} className="relative group">
                 {/* Background Effect */}
-                <div className={`absolute inset-0 ${color} rounded-xl blur-xl opacity-20 group-hover:opacity-60 transition-opacity duration-300 pointer-events-none`} />
+                <div className={`absolute inset-0 ${color} rounded-xl blur-xl opacity-10 group-hover:opacity-30 dark:opacity-20 dark:group-hover:opacity-60 transition-opacity duration-300 pointer-events-none`} />
 
                 {/* Card Content */}
-                <div className="relative bg-white dark:bg-gray-900 p-6 border border-gray-200 dark:border-gray-700 rounded-xl shadow-md hover:shadow-lg transition-transform duration-300 transform hover:-translate-y-1">
+                <div className="relative glass-card bg-white dark:bg-gray-900 p-6 border border-gray-200 dark:border-gray-700 rounded-xl shadow-glass hover:shadow-glass-hover dark:shadow-md dark:hover:shadow-lg transition-transform duration-300 transform hover:-translate-y-1">
                   <div className="flex items-center mb-4 space-x-4">
                     {/* Icon */}
                     <div className={`p-3 ${color} rounded-lg`}>
                       <Icon className="w-6 h-6 text-white" />
                     </div>
-                    <h3 className="text-xl font-semibold text-gray-800 dark:text-gray-100">{title}</h3>
+                    <h3 className="text-xl font-semibold text-ink dark:text-gray-100">{title}</h3>
                   </div>
-                  <ul className="text-sm sm:text-base list-disc pl-6 text-gray-600 dark:text-gray-300 space-y-1">
+                  <ul className="text-sm sm:text-base list-disc pl-6 text-ink-soft dark:text-gray-300 space-y-1">
                     {description.map((point, index) => (
                       <li key={index}>{point}</li>
                     ))}

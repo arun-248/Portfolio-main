@@ -54,7 +54,7 @@ export function ContactForm() {
           Name
         </label>
         <div className="relative">
-          <div className="absolute inset-y-0 left-3 flex items-center text-gray-400">
+          <div className="absolute inset-y-0 left-3 flex items-center text-violet-500 dark:text-gray-400">
             <User className="w-5 h-5" />
           </div>
           <input
@@ -65,7 +65,7 @@ export function ContactForm() {
             onChange={handleChange}
             required
             placeholder="Enter your name"
-            className="w-full pl-10 pr-4 py-2 rounded-lg border border-gray-300 dark:border-gray-700 bg-gray-100 dark:bg-gray-800 placeholder-gray-500 dark:placeholder-gray-400 focus:ring-2 focus:ring-blue-500 focus:outline-none"
+            className="w-full pl-10 pr-4 py-2 rounded-lg border border-az-border dark:border-gray-700 bg-white/80 dark:bg-gray-800 text-ink dark:text-white placeholder-ink-muted dark:placeholder-gray-400 focus:ring-2 focus:ring-violet-400 dark:focus:ring-blue-500 focus:outline-none"
           />
         </div>
       </div>
@@ -76,7 +76,7 @@ export function ContactForm() {
           Email
         </label>
         <div className="relative">
-          <div className="absolute inset-y-0 left-3 flex items-center text-gray-400">
+          <div className="absolute inset-y-0 left-3 flex items-center text-violet-500 dark:text-gray-400">
             <Mail className="w-5 h-5" />
           </div>
           <input
@@ -87,7 +87,7 @@ export function ContactForm() {
             onChange={handleChange}
             required
             placeholder="Enter your email"
-            className="w-full pl-10 pr-4 py-2 rounded-lg border border-gray-300 dark:border-gray-700 bg-gray-100 dark:bg-gray-800 placeholder-gray-500 dark:placeholder-gray-400 focus:ring-2 focus:ring-blue-500 focus:outline-none"
+            className="w-full pl-10 pr-4 py-2 rounded-lg border border-az-border dark:border-gray-700 bg-white/80 dark:bg-gray-800 text-ink dark:text-white placeholder-ink-muted dark:placeholder-gray-400 focus:ring-2 focus:ring-violet-400 dark:focus:ring-blue-500 focus:outline-none"
           />
         </div>
       </div>
@@ -98,7 +98,7 @@ export function ContactForm() {
           Message
         </label>
         <div className="relative">
-          <div className="absolute top-3 left-3 text-gray-400">
+          <div className="absolute top-3 left-3 text-violet-500 dark:text-gray-400">
             <FaRegCommentDots className="w-5 h-5" />
           </div>
           <textarea
@@ -109,7 +109,7 @@ export function ContactForm() {
             required
             placeholder="Enter your message"
             rows={4}
-            className="w-full pl-10 pr-4 py-2 rounded-lg border border-gray-300 dark:border-gray-700 bg-gray-100 dark:bg-gray-800 placeholder-gray-500 dark:placeholder-gray-400 focus:ring-2 focus:ring-blue-500 focus:outline-none resize-none"
+            className="w-full pl-10 pr-4 py-2 rounded-lg border border-az-border dark:border-gray-700 bg-white/80 dark:bg-gray-800 text-ink dark:text-white placeholder-ink-muted dark:placeholder-gray-400 focus:ring-2 focus:ring-violet-400 dark:focus:ring-blue-500 focus:outline-none resize-none"
           />
         </div>
       </div>
@@ -120,8 +120,8 @@ export function ContactForm() {
         disabled={status === 'submitting'}
         className={`w-full py-3 px-6 rounded-lg flex items-center justify-center gap-2 ${
           status === 'submitting'
-            ? 'bg-blue-400'
-            : 'bg-blue-600 hover:bg-blue-700 text-white'
+            ? 'bg-violet-400 dark:bg-blue-400 text-white'
+            : 'bg-gradient-to-r from-violet-600 to-fuchsia-500 hover:brightness-110 shadow-lg shadow-violet-400/40 dark:shadow-none dark:bg-none dark:bg-blue-600 dark:hover:brightness-100 dark:hover:bg-blue-700 text-white'
         }`}
       >
         {status === 'submitting' ? 'Sending...' : 'Send Message'}
