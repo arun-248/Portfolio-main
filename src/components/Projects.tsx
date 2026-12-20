@@ -1,4 +1,5 @@
-import { SectionTitle } from './ui/SectionTitle'; 
+
+import { SectionTitle } from './ui/SectionTitle';
 import { SectionBackground } from './ui/SectionBackground';
 import { ProjectCard } from './ui/ProjectCard';
 import {
@@ -57,6 +58,21 @@ const techStacks = {
 // Define projects
 const projects = [
   {
+    title: 'Cognivue AI',
+    description: `Developed an Explainable AI-powered framework to detect potential Generative AI overreliance among students and promote independent learning. Implemented machine learning models for overreliance prediction, SHAP for transparent explanations, and K-Means clustering for student behavioural profiling. Integrated personalized, rule-based learning interventions to strengthen critical thinking, independent problem-solving, and self-assessment. Built an interactive research platform with analytical dashboards, progress tracking, and downloadable reports.`,
+    image: '/assets/Cognivue_AI.png',
+    link: 'https://cognivue-ai-t2n5.onrender.com/',
+    github: 'https://github.com/arun-248/cognivue-ai.git',
+    techStack: [
+      techStacks.python,
+      techStacks.scikit,
+      { icon: FaProjectDiagram, name: 'SHAP', color: '#E97627' },
+      techStacks.pandas,
+      { icon: FaChartBar, name: 'Plotly', color: '#3F4F75' },
+      techStacks.streamlit,
+    ],
+  },
+  {
     title: 'Image Intelligence Risk Analysis System',
     description: `Built an AI-powered computer vision platform for automated scene understanding and risk detection using dual YOLOv8 deep learning models. Combined object detection, scene classification, and rule-based risk scoring to generate explainable safety insights. Designed an interactive analytical interface with visual outputs, similarity-based image comparison, and risk visualization dashboards. Integrated AI-generated investigation reports to support better awareness and decision-making.`,
     image: '/assets/Image-Intelligence-Risk-Analysis-System.png',
@@ -65,7 +81,6 @@ const projects = [
     techStack: [
       techStacks.python,
       { icon: FaEye, name: 'YOLOv8', color: '#FF6B35' },
-      
       { icon: FaProjectDiagram, name: 'OpenCV', color: '#5C3317' },
       { icon: FaEye, name: 'Computer Vision', color: '#00B4D8' },
       techStacks.streamlit,
@@ -134,7 +149,7 @@ const projects = [
   },
   {
     title: 'IPL Victory Probability Estimator',
-    description: `Developed a machine learning pipeline to estimate live IPL match win probabilities using historical and real-time match data. Engineered predictive features such as run rate, wickets remaining, and match context variables for improved model performance. Trained and optimized a classification model to provide dynamic probability updates during live matches. Implemented an interactive Streamlit application for real-time match insights and visual analytics for enhanced match analytics.`,
+    description: `Developed a machine learning pipeline to estimate live IPL match win probabilities using historical and real-time match data. Engineered predictive features such as run rate, wickets remaining, and match context variables for improved model performance. Trained and optimized a classification model to provide dynamic probability updates during live matches. Implemented an interactive Streamlit application for real-time match insights and visual analytics for enhanced match analytics and actionable insights for data-driven decision making.`,
     image: '/assets/ipl.png',
     link: 'https://iplwinpredictorbyarun.streamlit.app/',
     github: 'https://github.com/arun-248/ipl-win-probability-app.git',
@@ -160,19 +175,6 @@ const projects = [
       { icon: FaProjectDiagram, name: 'FAISS', color: '#009688' },
       { icon: SiPython, name: 'HuggingFace Embeddings', color: '#FFAE00' },
       { icon: SiNodedotjs, name: 'MCP Protocol', color: '#6D28D9' },
-    ],
-  },
-  {
-    title: 'Heart Disease Prediction',
-    description: `Created a machine learning model using Logistic Regression to predict the likelihood of heart disease based on clinical and demographic health indicators. Performed data preprocessing, exploratory data analysis, and feature engineering to prepare reliable training data. Evaluated the model using standard performance metrics to ensure prediction accuracy and interpretability. Built an interactive Streamlit dashboard to demonstrate real-time predictions for healthcare decision support applications.`,
-    image: '/assets/heart.jpg',
-    github: 'https://github.com/arun-248/Heart-Disease-Prediction.git',
-    techStack: [
-      techStacks.python,
-      techStacks.scikit,
-      techStacks.pandas,
-      techStacks.jupyter,
-      techStacks.streamlit,
     ],
   },
   {
